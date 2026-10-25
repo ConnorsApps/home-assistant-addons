@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0
+
+- frigate-notifications 0.4.0 ([changes](https://github.com/ConnorsApps/frigate-notifications/compare/v0.3.0...v0.4.0)).
+
 ## 0.3.0
 
 - frigate-notifications 0.3.0 ([changes](https://github.com/ConnorsApps/frigate-notifications/compare/v0.2.0...v0.3.0)).
