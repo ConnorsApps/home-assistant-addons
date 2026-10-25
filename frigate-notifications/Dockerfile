@@ -1,5 +1,5 @@
 # Bump SOURCE_VERSION with `version` in config.yaml.
-ARG SOURCE_VERSION=0.4.0
+ARG SOURCE_VERSION=0.5.0
 
 FROM ghcr.io/connorsapps/frigate-notifications:${SOURCE_VERSION} AS source
 
